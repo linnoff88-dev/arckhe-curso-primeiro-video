@@ -18,9 +18,9 @@ NÃ£o houve teste com alunos reais nem geraÃ§Ã£o de vÃ­deos Kling/Flow du
 
 ## ARCKHÉ
 
-- [Ficha](https://www.inema.club/cursos/290-seu-primeiro-video-com-ia-em-24-horas-v6-2/)
-- [Como aprender IA](https://www.inema.club/aprender-inteligencia-artificial/)
-- [CatÃ¡logo](https://www.inema.club/cursos/)
+- [Ficha](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
+- [Como aprender IA](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
+- [CatÃ¡logo](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
 
 ## English / EspaÃ±ol
 
@@ -43,9 +43,9 @@ EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o sim
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://www.inema.club/cursos/290-seu-primeiro-video-com-ia-em-24-horas-v6-2/)
-- [Guia: como aprender inteligÃªncia artificial](https://www.inema.club/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.inema.club/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
+- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
 <!-- /arckhe-backlink:v1 -->
 
 ---
