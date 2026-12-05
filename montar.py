@@ -4,7 +4,7 @@ from html import escape as esc
 import json, re, subprocess, sys
 
 ROOT = Path(__file__).resolve().parent
-SKILL = Path('/home/nmaldaner/projetos/formato-curso-inema/formato-curso-v6')
+SKILL = Path('/home/nmaldaner/projetos/formato-curso-arckhé/formato-curso-v6')
 base = json.loads((ROOT/'context/conteudo-base.json').read_text())
 lessons = json.loads((ROOT/'context/aulas-editoriais.json').read_text())
 
