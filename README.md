@@ -18,9 +18,9 @@ NÃ£o houve teste com alunos reais nem geraÃ§Ã£o de vÃ­deos Kling/Flow du
 
 ## ARCKHÉ
 
-- [Ficha](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
-- [Como aprender IA](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
-- [CatÃ¡logo](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
+- [Ficha](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/guia/)
+- [Como aprender IA](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/guia/)
+- [CatÃ¡logo](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/guia/)
 
 ## English / EspaÃ±ol
 
@@ -43,9 +43,9 @@ EvidÃªncias em `context/validacao-i18n.md`. RevisÃµes por agentes sÃ£o sim
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
-- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/guia/)
+- [Guia: como aprender inteligÃªncia artificial](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/guia/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-curso-primeiro-video/guia/)
 <!-- /arckhe-backlink:v1 -->
 
 ---
